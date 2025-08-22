@@ -5,7 +5,7 @@
 $host = "localhost";  
 $username = "root";
 $password = "";
-$database = "ecomerse_website";
+$database = "ecoverse";
 
 $conn = new mysqli($host, $username, $password, $database);
 
